@@ -1,3 +1,13 @@
-# TicTacToe-2.0 wiki!
+# TicTacToe-2.0
 
 ## Design decisions and assumptions
+
+### Main Class
+In the main class the game (TicTacToe.class) and it's dependencies are instantiated.
+Dependencies are exclusively injected through the constructor, you will not find the usage of 'new' anywhere but in the main method (except of course for java types like Map or Set). The only exception is for the Move.class, the reason for that is given further down the wiki.
+
+### Interfaces
+- The Display interface outputs all the game output, depending on it's implementation it can be the Console, HTTP, etc.
+- The Input interface receives the input from users, depending on it's implementation it can be the Console, HTTP, etc.
+- The Board interface is in charge of creating a representation of the current state of the game.
+- The Combination 
