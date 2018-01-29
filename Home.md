@@ -29,3 +29,7 @@
 - The move class doesn't have an interface and is instantiated using 'new' in the TicTacToe instance mainly because I didn't have the need to mock out the class for the tests and because the added complexity didn't seem necessary.
 
 - The StdInInput class doesn't close the inputstream in it's catch/final close because we want to keep System.in open for the whole lifetime of the game. That's also why the System.in dependency is not injected through the constructor as an Inputstream. I didn't want to have a class in which any Inputstream implementation could be injected without closing the stream in the class.
+
+- The NPC logic is not very advanced and could be improved a lot.
+
+- The while(true){} loop in Main could be improved a bit too, but I wanted to avoid complexity there also.
