@@ -11,3 +11,5 @@ Dependencies are exclusively injected through the constructor, you will not find
 - The Input interface receives the input from users, depending on it's implementation it can be the Console, HTTP, etc.
 - The Board interface is in charge of creating a representation of the current state of the game.
 - The Combination interface represents a unique combination of moves that lead to the victory of a particular player. Depending on the implementation, it can be a row, column or diagonal combination. For example, for a grid size of 3, the moves ```1,1 - 1,2 - 1,3``` represent a winning row combination.
+- The CombinationFactory interface is in charge of instantiating the Combination implementations.
+- The CombinationService interface is in charge of the game state, it creates all the possible Combinations, it notifies all the Combinations each time a new move is played, it keeps track of the played moves, and it determines if a game is won.
